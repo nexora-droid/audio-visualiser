@@ -13,12 +13,25 @@
             text-align: center;
             text-decoration: underline wavy;
         }
+        #file::file-selector-button {
+            background-color: black;
+            border: 2px solid white;
+            padding: 15px;
+            border-radius: 10px;
+            color: white;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        #file {
+            width: 200px;
+        }
     </style>
 </head>
 <body>
     <h1 id="title">Audio Visualizer</h1>
-    <input type="file" id="file" accept="audio/*">
-    <audio id="audio" controls></audio>
+    <div style="display: flex;flex-direction: column; align-items: center; gap: 20px;">
+        <input type="file" id="file" accept="audio/*">
+        <audio id="audio" controls></audio>
+    </div>
     <canvas id="canvas" width="800" height="300"></canvas>
 
     <script>
